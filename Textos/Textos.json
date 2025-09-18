@@ -1,0 +1,171 @@
+{
+  "inicio": {
+    "texto": [
+      ""
+    ],
+    "opcoes": {
+      "ir_hall_entrada": "Iniciar Jogo"
+    },
+    "proximos": {
+      "ir_hall_entrada": "hall_entrada"
+    }
+  },
+
+  "hall_entrada": {
+    "texto": [
+      "Você está no Hall de Entrada da mansão.",
+      "Um lustre empoeirado balança levemente acima de você.",
+      "As paredes exibem retratos de pessoas desconhecidas, que parecem observá-lo em silêncio.",
+      "Ao norte há um corredor, ao sul outro corredor.",
+      "No final do hall, você vê uma porta de ferro velha e trancada."
+    ],
+    "opcoes": {
+      "ir_corredor_norte": "Seguir para o Corredor Norte",
+      "ir_corredor_sul": "Seguir para o Corredor Sul",
+      "C": "Examinar a porta de ferro trancada"
+    },
+    "proximos": {
+      "ir_corredor_norte": "corredor_norte",
+      "ir_corredor_sul": "corredor_sul"
+    },
+    "acoes": {
+    "C": ["A porta de ferro está enferrujada e parece trancada."]
+  }
+  },
+
+  "corredor_norte": {
+    "texto": [
+      "Você entra no Corredor Norte.",
+      "O chão de madeira range a cada passo.",
+      "Há uma porta à direita, uma porta à esquerda e o corredor segue adiante até uma parede sem saída."
+    ],
+    "opcoes": {
+      "ir_biblioteca": "Entrar pela porta à direita (Biblioteca)",
+      "ir_sala_jantar": "Entrar pela porta à esquerda (Sala de Jantar)",
+      "ir_hall_entrada": "Voltar para o Hall de Entrada"
+    },
+    "proximos": {
+      "ir_biblioteca": "biblioteca",
+      "ir_sala_jantar": "sala_jantar",
+      "ir_hall_entrada": "hall_entrada"
+    }
+  },
+
+  "biblioteca": {
+    "texto": [
+      "Você entra na Biblioteca.",
+      "Prateleiras enormes se erguem até o teto, cheias de livros velhos.",
+      "Um cheiro de mofo preenche o ar.",
+      "A única saída é de volta para o Corredor Norte."
+    ],
+    "opcoes": {
+      "ir_corredor_norte": "Voltar para o Corredor Norte"
+    },
+    "proximos": {
+      "ir_corredor_norte": "corredor_norte"
+    }
+  },
+
+  "sala_jantar": {
+    "texto": [
+      "Você entra na Sala de Jantar.",
+      "Uma longa mesa coberta de poeira domina o centro.",
+      "Cadeiras estão viradas e pratos quebrados espalhados pelo chão.",
+      "Há apenas a saída para o Corredor Norte."
+    ],
+    "opcoes": {
+      "ir_corredor_norte": "Voltar para o Corredor Norte"
+    },
+    "proximos": {
+      "ir_corredor_norte": "corredor_norte"
+    }
+  },
+
+  "corredor_sul": {
+    "texto": [
+      "Você entra no Corredor Sul.",
+      "O ar está mais frio aqui, e você sente um arrepio percorrer sua espinha.",
+      "Há uma porta à esquerda, uma porta à direita e o corredor termina em uma escada antiga bloqueada por destroços."
+    ],
+    "opcoes": {
+      "ir_cozinha": "Entrar pela porta à esquerda (Cozinha)",
+      "ir_sala_estar": "Entrar pela porta à direita (Sala de Estar)",
+      "ir_hall_entrada": "Voltar para o Hall de Entrada"
+    },
+    "proximos": {
+      "ir_cozinha": "cozinha",
+      "ir_sala_estar": "sala_estar",
+      "ir_hall_entrada": "hall_entrada"
+    }
+  },
+
+  "cozinha": {
+    "texto": [
+      "Você entra na Cozinha.",
+      "Panelas enferrujadas e facas antigas estão espalhadas pelo balcão.",
+      "Uma camada grossa de poeira cobre tudo.",
+      "Há apenas a porta de volta para o Corredor Sul."
+    ],
+    "opcoes": {
+      "ir_corredor_sul": "Voltar para o Corredor Sul"
+    },
+    "proximos": {
+      "ir_corredor_sul": "corredor_sul"
+    }
+  },
+
+  "sala_estar": {
+    "texto": [
+      "Você entra na Sala de Estar.",
+      "Um sofá rasgado ocupa o centro do cômodo.",
+      "Na lareira apagada há cinzas recentes, como se alguém estivesse ali não faz muito tempo.",
+      "A única saída é para o Corredor Sul."
+    ],
+    "opcoes": {
+      "test": "test",
+      "item_test": "item_test",
+      "ir_test": "ir"
+    },
+    "proximos": {
+      "test": "test",
+      "item_test": "item_test",
+      "ir_test": "ir_test"
+    }
+  },
+
+  "test": {
+    "texto": [
+      "TESTE"
+    ],
+    "opcoes": {
+      "ir_corredor_sul": "sala_estar",
+      "test2": "test2"
+    },
+    "proximos": {
+      "ir_corredor_sul": "sala_estar",
+      "test2": "test2"
+    }
+  },
+  "test2": {
+    "texto": [
+      "TESTE"
+    ],
+    "opcoes": {
+      "ir_corredor_sul": "sala_estar"
+    },
+    "proximos": {
+      "ir_corredor_sul": "sala_estar"
+    }
+  },
+  "ir_test": {
+    "texto": [
+      "Teste IR"
+    ],
+    "opcoes": {
+      "ir_corredor_sul": "sala_estar"
+    },
+    "proximos": {
+      "ir_corredor_sul": "sala_estar"
+    }
+  }
+}

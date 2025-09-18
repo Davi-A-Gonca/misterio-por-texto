@@ -1,0 +1,17 @@
+{
+  "item_test": {
+    "nome": "Teste",
+    "texto": [
+      "item_test"
+    ],
+    "inventory": false
+  },
+  "item_test2": {
+    "nome": "Teste2",
+    "texto": [
+      "item_test2",
+      "Porque"
+    ],
+    "inventory": true
+  }
+}
